@@ -5,7 +5,9 @@ needs no Flash and no Ruffle. It plays the same as the original: Auto Show,
 Manual Show, Quick Launch, seven firework types, five backdrops, and the
 original art and sounds.
 
-- **Play the original page:** <https://andkon.com/arcade/other/fireworks/>
+**▶ Play: <https://andkon.dev/fireworks-html5/>**
+
+- **Original Flash page:** <https://andkon.com/arcade/other/fireworks/>
 - **Player report on Reddit:** <https://www.reddit.com/r/andkon/comments/1y6abpr/help/>
 - **Ruffle bug:** [ruffle-rs/ruffle#24112](https://github.com/ruffle-rs/ruffle/issues/24112)
 
@@ -30,18 +32,6 @@ Changes from the SWF:
   replacing the MochiAds leaderboard (shut down in 2014).
 - No site lock.
 - Scales to small screens and works with touch.
-
-## Run it
-
-Serve the folder and open it in a browser:
-
-```
-python -m http.server 8791 --bind 127.0.0.1
-```
-
-Then open <http://127.0.0.1:8791/>. To put it on andkon.com, upload
-`index.html`, `game.js` and `assets/` to `/arcade/other/fireworks/html5/`.
-`deploy/index.php` embeds it on the game page and keeps the SWF as a fallback.
 
 ## Credits
 
