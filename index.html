@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fireworks</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 4 / 3));
+    height: auto;
+    aspect-ratio: 4 / 3;
+    outline: none;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  noscript { color: #fff; font: 16px sans-serif; padding: 16px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="640" height="480" tabindex="0" aria-label="Fireworks game"></canvas>
+<noscript>Fireworks needs JavaScript.</noscript>
+<script src="game.js"></script>
+</body>
+</html>
